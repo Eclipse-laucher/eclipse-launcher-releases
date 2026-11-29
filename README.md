@@ -1,4 +1,4 @@
-# 12hr_ Launcher
+
 
 Launcher de Minecraft para Linux (x86_64). Os arquivos estão em [Releases](../../releases/latest).
 
