@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Noticias do launcher. A primeira e a mais nova. O id e o link que abre ao clicar, e o content pode ter HTML escapado. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ECLIPSE Launcher</title>
+  <id>https://github.com/ECLIPSE-beep/eclipse-launcher-releases</id>
+  <updated>2026-11-29T00:00:00Z</updated>
+  <entry>
+    <title>Bem-vindo ao ECLIPSE Launcher</title>
+    <id>https://github.com/ECLIPSE-beep/eclipse-launcher-releases</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <content type="html">As novidades do launcher e do ECLIPSE Client aparecem aqui.</content>
+  </entry>
+</feed>
