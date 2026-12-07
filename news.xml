@@ -5,6 +5,12 @@
   <id>https://github.com/ECLIPSE-beep/eclipse-launcher-releases</id>
   <updated>2026-12-07T00:00:00Z</updated>
   <entry>
+    <title>Como desativar o Eclipse Client</title>
+    <id>https://github.com/Eclipse-laucher/eclipse-launcher-releases/releases/tag/v2.0.2</id>
+    <updated>2026-12-07T23:00:00Z</updated>
+    <content type="html">Para jogar sem o Eclipse Client, abra Settings, vá na aba Essentials e mude a opção Eclipse Client para Off. Na próxima vez que você abrir o jogo, o launcher não coloca o client nem o loader na instância. Para voltar a usar, mude a opção para On: o client carrega já na primeira partida, sem precisar reabrir o jogo. Isso funciona a partir da versão 2.0.2 do launcher.</content>
+  </entry>
+  <entry>
     <title>Versão 2.0.0: Rich Presence no Discord</title>
     <id>https://github.com/ECLIPSE-beep/eclipse-launcher-releases/releases/tag/v2.0.0</id>
     <updated>2026-12-07T00:00:00Z</updated>
