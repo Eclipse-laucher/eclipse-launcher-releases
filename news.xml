@@ -3,7 +3,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ECLIPSE Launcher</title>
   <id>https://github.com/ECLIPSE-beep/eclipse-launcher-releases</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <entry>
+    <title>Versão 2.0.0: Rich Presence no Discord</title>
+    <id>https://github.com/ECLIPSE-beep/eclipse-launcher-releases/releases/tag/v2.0.0</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <content type="html">Agora o seu perfil do Discord mostra se você está no launcher ou jogando, com a instância, a versão do Minecraft, o loader e o tempo de jogo. A logo do ECLIPSE fica na imagem grande e a cabeça 3D da sua skin no canto; passe o mouse nela para ver o nick. Dá para desligar em Settings, na aba Essentials, opção Discord. Para atualizar, clique em Update to 2.0.0 no canto de baixo do launcher.</content>
+  </entry>
   <entry>
     <title>Bem-vindo ao ECLIPSE Launcher</title>
     <id>https://github.com/ECLIPSE-beep/eclipse-launcher-releases</id>
