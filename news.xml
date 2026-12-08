@@ -3,7 +3,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ECLIPSE Launcher</title>
   <id>https://github.com/ECLIPSE-beep/eclipse-launcher-releases</id>
-  <updated>2026-12-08T22:00:00Z</updated>
+  <updated>2026-12-08T23:00:00Z</updated>
+  <entry>
+    <title>Versão 3.0.0</title>
+    <id>https://github.com/Eclipse-laucher/eclipse-launcher-releases/releases/tag/v3.0.0</id>
+    <updated>2026-12-08T23:00:00Z</updated>
+    <content type="html">A 3.0.0 corrige o sandbox: com ele ligado, o jogo não abria nas versões mais novas do Minecraft e parava com o erro "natives does not exist". Agora ele abre normalmente. Quem vem da 2.0.2 também ganha tudo da 2.0.3: o sandbox para o jogo e a troca de conta sem reiniciar no ECLIPSE Client 0.2.3. Para atualizar, clique em Update to 3.0.0 no canto de baixo do launcher.</content>
+  </entry>
   <entry>
     <title>Versão 2.0.3: sandbox para o jogo</title>
     <id>https://github.com/Eclipse-laucher/eclipse-launcher-releases/releases/tag/v2.0.3</id>
