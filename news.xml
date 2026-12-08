@@ -3,7 +3,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ECLIPSE Launcher</title>
   <id>https://github.com/ECLIPSE-beep/eclipse-launcher-releases</id>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-08T22:00:00Z</updated>
+  <entry>
+    <title>Versão 2.0.3: sandbox para o jogo</title>
+    <id>https://github.com/Eclipse-laucher/eclipse-launcher-releases/releases/tag/v2.0.3</id>
+    <updated>2026-12-08T22:00:00Z</updated>
+    <content type="html">O launcher agora pode abrir o jogo dentro de um sandbox. Lá dentro, o Minecraft e os mods só enxergam a pasta da instância e o que você liberar. Eles não conseguem ler os seus arquivos, o seu navegador nem as contas salvas no launcher. Para ligar, abra Settings, clique na categoria Sandbox e mude a opção Sandbox para On. Na mesma tela dá para tirar a internet do jogo, deixar ele ler as pastas Downloads e Documentos e escolher outras pastas que ele pode usar. O próprio card avisa se o sandbox funciona no seu computador. No Linux ele precisa do bubblewrap e do xdg-dbus-proxy instalados. Se o sandbox estiver ligado e não puder rodar, o jogo não abre e o launcher explica o motivo. O sandbox vem desligado. A 2.0.3 também deixa o ECLIPSE Client 0.2.3 trocar de conta sem reiniciar o jogo: no menu, clique no card do perfil. Para atualizar, clique em Update to 2.0.3 no canto de baixo do launcher.</content>
+  </entry>
   <entry>
     <title>Como desativar o Eclipse Client</title>
     <id>https://github.com/Eclipse-laucher/eclipse-launcher-releases/releases/tag/v2.0.2</id>
