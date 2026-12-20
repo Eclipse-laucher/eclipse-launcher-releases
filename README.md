@@ -15,3 +15,4 @@ O launcher avisa quando há versão nova e se atualiza sozinho, se você aceitar
 
 Baseado no [Prism Launcher](https://prismlauncher.org) (GPL-3.0). Não é feito nem apoiado pelo projeto Prism Launcher.
 O [código-fonte do launcher](https://github.com/ECLIPSE-beep/eclipse-launcher) é aberto, e o de cada versão está anexado a ela.
+a
