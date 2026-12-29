@@ -1,5 +1,3 @@
-
-
 Launcher de Minecraft para Linux (x86_64) e Windows 10 e 11. Os arquivos estão em [Releases](../../releases/latest).
 
 | Sistema | Arquivo | Como |
@@ -7,12 +5,12 @@ Launcher de Minecraft para Linux (x86_64) e Windows 10 e 11. Os arquivos estão 
 | Linux | `.tar.gz` | Extraia e rode `./install.sh`. Instala só para o seu usuário, sem senha. |
 | Linux | `.AppImage` | Dê permissão de execução e abra. |
 | Windows | `-Setup.exe` | Abra o instalador. Instala só para o seu usuário. |
-| Windows | `-portable.zip` | Extraia e abra `eclipse-launcher.exe`. |
 
-A versão de Windows é experimental e não é assinada, então o SmartScreen vai avisar.
+No Linux, é preciso ter glibc 2.39 ou mais nova (Ubuntu 24.04 em diante). A versão de Windows é experimental e não é assinada, então o SmartScreen vai avisar.
 
-O launcher avisa quando há versão nova e se atualiza sozinho, se você aceitar. O portable de Windows é a exceção.
+Quem usa a 3.1 pode atualizar por ela mesma. Na primeira abertura, a 4.0.0 copia as instâncias, contas e configurações, e só apaga a pasta antiga se você pedir.
 
-Baseado no [Prism Launcher](https://prismlauncher.org) (GPL-3.0). Não é feito nem apoiado pelo projeto Prism Launcher.
-O [código-fonte do launcher](https://github.com/ECLIPSE-beep/eclipse-launcher) é aberto, e o de cada versão está anexado a ela.
-a
+A 4.0.0 ainda não avisa quando há versão nova. Por enquanto, confira esta página.
+
+Baseado no [Pandora Launcher](https://github.com/Moulberry/PandoraLauncher) (MIT). Não é feito nem apoiado pelo projeto Pandora Launcher.
+Até a 3.1, o launcher era baseado no [Prism Launcher](https://prismlauncher.org) (GPL-3.0), e o código-fonte da 3.1.0 está anexado a ela.
