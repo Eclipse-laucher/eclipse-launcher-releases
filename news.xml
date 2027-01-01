@@ -3,7 +3,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ECLIPSE Launcher</title>
   <id>https://github.com/ECLIPSE-beep/eclipse-launcher-releases</id>
-  <updated>2026-12-22T18:25:18Z</updated>
+  <updated>2027-01-01T07:52:24Z</updated>
+  <entry>
+    <title>ECLIPSE Client 2.1.0</title>
+    <id>tag:eclipse-launcher,2027-01-01:client-2.1.0</id>
+    <updated>2027-01-01T07:52:24Z</updated>
+    <content type="html">O ECLIPSE Client 2.1.0 saiu e é oficial: tudo o que estava nas betas 2.0 agora é para todo mundo. São três mods novos. Lugares marcados guarda onde você está com a tecla N e mostra a distância até lá. Tempo da TNT mostra quantos segundos faltam para ela explodir. Desfoque de movimento deixa um rastro na imagem quando você vira a câmera. Quem vem da 1.0.0 também recebe o HUD com 19 caixas que você arrasta pela tela, a aba Amigos para trocar mensagens com quem usa o Eclipse, o Modo leve para ganhar FPS, a mira refeita e o céu de tempestade. Os mods ficam na aba Mods do client. A 2.1.0 funciona na 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2 e 26.3. Com o Eclipse Client ligado no launcher, a versão nova é baixada quando você abre o jogo.</content>
+  </entry>
   <entry>
     <title>ECLIPSE Client 1.0.0</title>
     <id>tag:eclipse-launcher,2026-12-22:client-1.0.0</id>
